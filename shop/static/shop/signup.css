@@ -1,0 +1,75 @@
+/* Background Gradient */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #f0e3ff, #ff00ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.signup-container {
+  text-align: center;
+}
+
+/* Heading */
+.signup-container h2 {
+  margin-bottom: 40px;
+  color: #000;
+  font-weight: bold;
+}
+
+/* Form Layout */
+.form-group {
+  margin: 10px 0;
+}
+
+label {
+  display: inline-block;
+  width: 150px;
+  text-align: right;
+  margin-right: 10px;
+  font-weight: bold;
+  color: #000;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 230px;
+  padding: 8px;
+  border: 1px solid #000;
+  border-radius: 3px;
+}
+
+/* Signup Button */
+.signup-btn {
+  background: linear-gradient(to right, #ffcc00, #ffd580);
+  border: none;
+  padding: 10px 40px;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: linear-gradient(to right, #ffd580, #ffcc00);
+}
+
+/* Login Link */
+.login-link {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #000;
+}
+
+.login-link a {
+  text-decoration: none;
+  color: red;
+  font-weight: bold;
+}
